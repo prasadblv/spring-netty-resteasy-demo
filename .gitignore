@@ -1,0 +1,143 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+.flattened-pom.xml
+
+# Maven build output
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+# Maven cache and local repository
+.m2/
+.maven/
+
+# Graphify
+graphify-out/
+.graphify_root
+.graphify_python
+
+# IDE - IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+*.class
+
+# IDE - Eclipse
+.classpath
+.project
+.settings/
+bin/
+.DS_Store
+*.pydevproject
+.pyc
+.pyo
+*.egg-info/
+
+# IDE - VS Code
+.vscode/
+*.code-workspace
+launch.json
+settings.json
+
+# IDE - NetBeans
+nbproject/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# IDE - Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+*.temp
+
+# Build and compilation
+build/
+dist/
+*.o
+*.a
+*.so
+
+# Package management
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Project-specific
+*.log
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+gradle-wrapper.properties
+
+# IntelliJ
+*.hprof
+
+# OSX
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+
+# Linux
+.directory
+
+# Backup files
+*.backup
+*.bkp
+
+# Archive files (except JARs which may be needed)
+*.rar
+*.7z
+
+# Compiled Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# Local development
+local.properties
+local.xml
+
